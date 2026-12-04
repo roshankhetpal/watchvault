@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WatchVault</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <span class="logo">🎬</span>
+        <span class="app-name">WatchVault</span>
+      </div>
+      <div class="header-right">
+        <button id="btn-clear" class="icon-btn" title="Clear all history">🗑️</button>
+      </div>
+    </header>
+
+    <!-- Search & Filter -->
+    <div class="controls">
+      <input
+        type="text"
+        id="search-input"
+        class="search-input"
+        placeholder="Search history..."
+        autocomplete="off"
+      />
+      <select id="platform-filter" class="platform-filter">
+        <option value="">All Platforms</option>
+      </select>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="stats-bar">
+      <span id="entry-count">0 videos</span>
+      <label class="sort-label">
+        Sort:
+        <select id="sort-select" class="sort-select">
+          <option value="recent">Recent</option>
+          <option value="progress">Progress</option>
+          <option value="title">Title</option>
+        </select>
+      </label>
+    </div>
+
+    <!-- History List -->
+    <div id="history-list" class="history-list">
+      <div class="empty-state" id="empty-state">
+        <div class="empty-icon">📺</div>
+        <p>No watch history yet.</p>
+        <p class="empty-sub">Start watching on YouTube, Netflix, or any supported platform and WatchVault will track your progress automatically.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="../utils/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
+

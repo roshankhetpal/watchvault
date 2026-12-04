@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Kiro
+.kiro/
+
+# Node (if you ever add a build step)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build output
+dist/
+build/
+*.zip
+*.crx
+
+# Env / secrets
+.env
+.env.*
